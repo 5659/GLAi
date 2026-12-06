@@ -1,0 +1,20 @@
+# 谷歌精简清单 (QuanX filter_remote 用)
+# 用关键词匹配 Google / YouTube，再补上不含这两个词的域名
+# 注意: 本文件要排在去广告规则之后 (googlesyndication 等也含 google，需先被拦截)
+# 如已有单独的 YouTube.list，请排在本文件之前
+
+# ===== 关键词 =====
+host-keyword, google, GOOGLE
+host-keyword, youtube, GOOGLE
+
+# ===== 不含上述关键词的谷歌域名 =====
+host-suffix, gstatic.com, GOOGLE
+host-suffix, ggpht.com, GOOGLE
+host-suffix, ytimg.com, GOOGLE
+host-suffix, youtu.be, GOOGLE
+host-suffix, yt.be, GOOGLE
+host-suffix, gmail.com, GOOGLE
+host-suffix, gvt1.com, GOOGLE
+host-suffix, gvt2.com, GOOGLE
+host-suffix, chrome.com, GOOGLE
+host-suffix, translate.goog, GOOGLE
