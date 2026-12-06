@@ -138,7 +138,7 @@ host-suffix, pandora.com, PROXY
 host-suffix, bandcamp.com, PROXY
 host-suffix, mixcloud.com, PROXY
 host-suffix, pikpak.com, PROXY
-
+host-suffix, mypikpak.com, PROXY
 
 # ===== AI =====
 host-suffix, openai.com, PROXY
