@@ -1,6 +1,8 @@
 # Advertising
 # > General
 DOMAIN-KEYWORD,adservice,REJECT
+DOMAIN-SUFFIX, app-analytics-services.com, REJECT
+DOMAIN-SUFFIX, app-analytics-services-att.com, REJECT
 
 DOMAIN-SUFFIX,1phads.com,REJECT
 DOMAIN-SUFFIX,1rtb.com,REJECT
