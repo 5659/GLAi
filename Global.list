@@ -1,0 +1,565 @@
+# 国外常用网站精简清单 (QuanX filter_remote 用)
+# 用法: 在 [filter_remote] 中直接引用本文件，策略已写为 PROXY (如再加 force-policy 会覆盖它)
+# 不含: YouTube / TikTok / Apple / Microsoft / 字节系 (已有单独规则)
+
+# ===== Google =====
+host-suffix, google.com, PROXY
+host-suffix, google, PROXY
+host-suffix, googleapis.com, PROXY
+host-suffix, gstatic.com, PROXY
+host-suffix, googleusercontent.com, PROXY
+host-suffix, ggpht.com, PROXY
+host-suffix, gvt1.com, PROXY
+host-suffix, gvt2.com, PROXY
+host-suffix, goo.gl, PROXY
+host-suffix, g.co, PROXY
+host-suffix, withgoogle.com, PROXY
+host-suffix, blogspot.com, PROXY
+host-suffix, blogger.com, PROXY
+host-suffix, appspot.com, PROXY
+host-suffix, googlesource.com, PROXY
+host-suffix, android.com, PROXY
+host-suffix, chromium.org, PROXY
+host-suffix, golang.org, PROXY
+host-suffix, go.dev, PROXY
+host-suffix, web.dev, PROXY
+host-suffix, tensorflow.org, PROXY
+host-suffix, flutter.dev, PROXY
+host-suffix, dart.dev, PROXY
+host-suffix, firebaseio.com, PROXY
+host-suffix, firebaseapp.com, PROXY
+
+# ===== Meta =====
+host-suffix, facebook.com, PROXY
+host-suffix, facebook.net, PROXY
+host-suffix, fb.com, PROXY
+host-suffix, fb.me, PROXY
+host-suffix, fbcdn.net, PROXY
+host-suffix, fbsbx.com, PROXY
+host-suffix, instagram.com, PROXY
+host-suffix, cdninstagram.com, PROXY
+host-suffix, whatsapp.com, PROXY
+host-suffix, whatsapp.net, PROXY
+host-suffix, messenger.com, PROXY
+host-suffix, meta.com, PROXY
+host-suffix, oculus.com, PROXY
+host-suffix, threads.net, PROXY
+
+# ===== X / Twitter =====
+host-suffix, twitter.com, PROXY
+host-suffix, x.com, PROXY
+host-suffix, twimg.com, PROXY
+host-suffix, t.co, PROXY
+
+# ===== 即时通讯 =====
+host-suffix, telegram.org, PROXY
+host-suffix, telegram.me, PROXY
+host-suffix, t.me, PROXY
+host-suffix, telegra.ph, PROXY
+host-suffix, telesco.pe, PROXY
+host-suffix, signal.org, PROXY
+host-suffix, line.me, PROXY
+host-suffix, line-scdn.net, PROXY
+host-suffix, line-apps.com, PROXY
+host-suffix, line-cdn.net, PROXY
+host-suffix, line.naver.jp, PROXY
+host-suffix, naver.jp, PROXY
+host-suffix, linecorp.com, PROXY
+host-suffix, kakao.com, PROXY
+host-suffix, kakao.co.kr, PROXY
+host-suffix, kakaocdn.net, PROXY
+host-suffix, zalo.me, PROXY
+host-suffix, band.us, PROXY
+host-suffix, threema.ch, PROXY
+host-suffix, wire.com, PROXY
+host-suffix, element.io, PROXY
+host-suffix, matrix.org, PROXY
+host-suffix, tinder.com, PROXY
+host-suffix, gotinder.com, PROXY
+host-suffix, bumble.com, PROXY
+host-suffix, hinge.co, PROXY
+host-suffix, bereal.com, PROXY
+host-suffix, vsco.co, PROXY
+host-suffix, discord.com, PROXY
+host-suffix, discord.gg, PROXY
+host-suffix, discord.media, PROXY
+host-suffix, discordapp.com, PROXY
+host-suffix, discordapp.net, PROXY
+host-suffix, slack.com, PROXY
+host-suffix, slack-edge.com, PROXY
+host-suffix, zoom.us, PROXY
+host-suffix, viber.com, PROXY
+
+# ===== 社交 / 社区 =====
+host-suffix, reddit.com, PROXY
+host-suffix, redd.it, PROXY
+host-suffix, redditmedia.com, PROXY
+host-suffix, redditstatic.com, PROXY
+host-suffix, linkedin.com, PROXY
+host-suffix, licdn.com, PROXY
+host-suffix, pinterest.com, PROXY
+host-suffix, pinimg.com, PROXY
+host-suffix, tumblr.com, PROXY
+host-suffix, medium.com, PROXY
+host-suffix, substack.com, PROXY
+host-suffix, quora.com, PROXY
+host-suffix, quoracdn.net, PROXY
+host-suffix, flickr.com, PROXY
+host-suffix, staticflickr.com, PROXY
+host-suffix, snapchat.com, PROXY
+host-suffix, bsky.app, PROXY
+host-suffix, bsky.social, PROXY
+host-suffix, mastodon.social, PROXY
+host-suffix, patreon.com, PROXY
+host-suffix, imgur.com, PROXY
+host-suffix, giphy.com, PROXY
+host-suffix, tenor.com, PROXY
+host-suffix, 9gag.com, PROXY
+host-suffix, deviantart.com, PROXY
+host-suffix, behance.net, PROXY
+host-suffix, dribbble.com, PROXY
+host-suffix, goodreads.com, PROXY
+host-suffix, yelp.com, PROXY
+host-suffix, disqus.com, PROXY
+host-suffix, disquscdn.com, PROXY
+host-suffix, gravatar.com, PROXY
+
+# ===== 流媒体 / 音乐 =====
+host-suffix, netflix.com, PROXY
+host-suffix, netflix.net, PROXY
+host-suffix, nflxvideo.net, PROXY
+host-suffix, nflximg.net, PROXY
+host-suffix, nflximg.com, PROXY
+host-suffix, nflxext.com, PROXY
+host-suffix, nflxso.net, PROXY
+host-suffix, fast.com, PROXY
+host-suffix, spotify.com, PROXY
+host-suffix, scdn.co, PROXY
+host-suffix, spotifycdn.com, PROXY
+host-suffix, twitch.tv, PROXY
+host-suffix, ttvnw.net, PROXY
+host-suffix, jtvnw.net, PROXY
+host-suffix, twitchcdn.net, PROXY
+host-suffix, disneyplus.com, PROXY
+host-suffix, disney-plus.net, PROXY
+host-suffix, dssott.com, PROXY
+host-suffix, bamgrid.com, PROXY
+host-suffix, hulu.com, PROXY
+host-suffix, hulustream.com, PROXY
+host-suffix, primevideo.com, PROXY
+host-suffix, aiv-cdn.net, PROXY
+host-suffix, hbo.com, PROXY
+host-suffix, hbomax.com, PROXY
+host-suffix, max.com, PROXY
+host-suffix, peacocktv.com, PROXY
+host-suffix, paramountplus.com, PROXY
+host-suffix, crunchyroll.com, PROXY
+host-suffix, vimeo.com, PROXY
+host-suffix, vimeocdn.com, PROXY
+host-suffix, dailymotion.com, PROXY
+host-suffix, soundcloud.com, PROXY
+host-suffix, sndcdn.com, PROXY
+host-suffix, tidal.com, PROXY
+host-suffix, deezer.com, PROXY
+host-suffix, pandora.com, PROXY
+host-suffix, bandcamp.com, PROXY
+host-suffix, mixcloud.com, PROXY
+
+# ===== AI =====
+host-suffix, openai.com, PROXY
+host-suffix, chatgpt.com, PROXY
+host-suffix, oaistatic.com, PROXY
+host-suffix, oaiusercontent.com, PROXY
+host-suffix, sora.com, PROXY
+host-suffix, anthropic.com, PROXY
+host-suffix, claude.ai, PROXY
+host-suffix, claude.com, PROXY
+host-suffix, perplexity.ai, PROXY
+host-suffix, x.ai, PROXY
+host-suffix, grok.com, PROXY
+host-suffix, huggingface.co, PROXY
+host-suffix, hf.co, PROXY
+host-suffix, midjourney.com, PROXY
+host-suffix, stability.ai, PROXY
+host-suffix, poe.com, PROXY
+host-suffix, character.ai, PROXY
+host-suffix, mistral.ai, PROXY
+host-suffix, deepmind.com, PROXY
+host-suffix, cohere.com, PROXY
+host-suffix, replicate.com, PROXY
+host-suffix, civitai.com, PROXY
+host-suffix, runwayml.com, PROXY
+host-suffix, elevenlabs.io, PROXY
+host-suffix, suno.com, PROXY
+host-suffix, cursor.com, PROXY
+host-suffix, cursor.sh, PROXY
+host-suffix, githubcopilot.com, PROXY
+host-suffix, openrouter.ai, PROXY
+host-suffix, groq.com, PROXY
+host-suffix, ideogram.ai, PROXY
+host-suffix, leonardo.ai, PROXY
+
+# ===== 开发 / 云服务 =====
+host-suffix, github.com, PROXY
+host-suffix, github.io, PROXY
+host-suffix, github.dev, PROXY
+host-suffix, githubapp.com, PROXY
+host-suffix, githubassets.com, PROXY
+host-suffix, githubusercontent.com, PROXY
+host-suffix, gitlab.com, PROXY
+host-suffix, gitlab.io, PROXY
+host-suffix, bitbucket.org, PROXY
+host-suffix, atlassian.com, PROXY
+host-suffix, atlassian.net, PROXY
+host-suffix, stackoverflow.com, PROXY
+host-suffix, stackexchange.com, PROXY
+host-suffix, sstatic.net, PROXY
+host-suffix, superuser.com, PROXY
+host-suffix, askubuntu.com, PROXY
+host-suffix, npmjs.com, PROXY
+host-suffix, npmjs.org, PROXY
+host-suffix, yarnpkg.com, PROXY
+host-suffix, pypi.org, PROXY
+host-suffix, pythonhosted.org, PROXY
+host-suffix, python.org, PROXY
+host-suffix, rust-lang.org, PROXY
+host-suffix, crates.io, PROXY
+host-suffix, docs.rs, PROXY
+host-suffix, rubygems.org, PROXY
+host-suffix, docker.com, PROXY
+host-suffix, docker.io, PROXY
+host-suffix, quay.io, PROXY
+host-suffix, gcr.io, PROXY
+host-suffix, ghcr.io, PROXY
+host-suffix, k8s.io, PROXY
+host-suffix, kubernetes.io, PROXY
+host-suffix, cloudflare.com, PROXY
+host-suffix, workers.dev, PROXY
+host-suffix, pages.dev, PROXY
+host-suffix, vercel.com, PROXY
+host-suffix, vercel.app, PROXY
+host-suffix, netlify.com, PROXY
+host-suffix, netlify.app, PROXY
+host-suffix, heroku.com, PROXY
+host-suffix, herokuapp.com, PROXY
+host-suffix, digitalocean.com, PROXY
+host-suffix, linode.com, PROXY
+host-suffix, vultr.com, PROXY
+host-suffix, amazonaws.com, PROXY
+host-suffix, sourceforge.net, PROXY
+host-suffix, gnu.org, PROXY
+host-suffix, ubuntu.com, PROXY
+host-suffix, debian.org, PROXY
+host-suffix, archlinux.org, PROXY
+host-suffix, kernel.org, PROXY
+host-suffix, mozilla.org, PROXY
+host-suffix, mozilla.net, PROXY
+host-suffix, firefox.com, PROXY
+host-suffix, w3.org, PROXY
+host-suffix, jetbrains.com, PROXY
+host-suffix, postman.com, PROXY
+host-suffix, ycombinator.com, PROXY
+host-suffix, producthunt.com, PROXY
+
+# ===== 效率 / 办公 / 存储 =====
+host-suffix, figma.com, PROXY
+host-suffix, canva.com, PROXY
+host-suffix, notion.so, PROXY
+host-suffix, notion.com, PROXY
+host-suffix, airtable.com, PROXY
+host-suffix, trello.com, PROXY
+host-suffix, asana.com, PROXY
+host-suffix, dropbox.com, PROXY
+host-suffix, dropboxusercontent.com, PROXY
+host-suffix, box.com, PROXY
+host-suffix, mega.nz, PROXY
+host-suffix, mega.io, PROXY
+host-suffix, wetransfer.com, PROXY
+host-suffix, evernote.com, PROXY
+host-suffix, 1password.com, PROXY
+host-suffix, bitwarden.com, PROXY
+host-suffix, lastpass.com, PROXY
+host-suffix, proton.me, PROXY
+host-suffix, protonmail.com, PROXY
+host-suffix, tutanota.com, PROXY
+host-suffix, wordpress.com, PROXY
+host-suffix, wordpress.org, PROXY
+host-suffix, wp.com, PROXY
+host-suffix, squarespace.com, PROXY
+host-suffix, shopify.com, PROXY
+host-suffix, myshopify.com, PROXY
+
+# ===== 资讯 / 百科 =====
+host-suffix, wikipedia.org, PROXY
+host-suffix, wikimedia.org, PROXY
+host-suffix, wikibooks.org, PROXY
+host-suffix, wiktionary.org, PROXY
+host-suffix, wikiquote.org, PROXY
+host-suffix, wikidata.org, PROXY
+host-suffix, mediawiki.org, PROXY
+host-suffix, archive.org, PROXY
+host-suffix, archive.ph, PROXY
+host-suffix, archive.is, PROXY
+host-suffix, nytimes.com, PROXY
+host-suffix, nyt.com, PROXY
+host-suffix, bbc.com, PROXY
+host-suffix, bbc.co.uk, PROXY
+host-suffix, bbci.co.uk, PROXY
+host-suffix, cnn.com, PROXY
+host-suffix, bloomberg.com, PROXY
+host-suffix, wsj.com, PROXY
+host-suffix, reuters.com, PROXY
+host-suffix, theguardian.com, PROXY
+host-suffix, washingtonpost.com, PROXY
+host-suffix, ft.com, PROXY
+host-suffix, economist.com, PROXY
+host-suffix, forbes.com, PROXY
+host-suffix, time.com, PROXY
+host-suffix, theatlantic.com, PROXY
+host-suffix, newyorker.com, PROXY
+host-suffix, voanews.com, PROXY
+host-suffix, rfa.org, PROXY
+host-suffix, rfi.fr, PROXY
+host-suffix, dw.com, PROXY
+host-suffix, france24.com, PROXY
+host-suffix, aljazeera.com, PROXY
+host-suffix, theverge.com, PROXY
+host-suffix, techcrunch.com, PROXY
+host-suffix, wired.com, PROXY
+host-suffix, arstechnica.com, PROXY
+host-suffix, engadget.com, PROXY
+host-suffix, cnet.com, PROXY
+host-suffix, zdnet.com, PROXY
+host-suffix, 9to5mac.com, PROXY
+host-suffix, macrumors.com, PROXY
+host-suffix, imdb.com, PROXY
+host-suffix, rottentomatoes.com, PROXY
+
+# ===== 媒体: 美国 / 加拿大 =====
+host-suffix, cnn.io, PROXY
+host-suffix, turner.com, PROXY
+host-suffix, nbcnews.com, PROXY
+host-suffix, cbsnews.com, PROXY
+host-suffix, abcnews.go.com, PROXY
+host-suffix, foxnews.com, PROXY
+host-suffix, usatoday.com, PROXY
+host-suffix, latimes.com, PROXY
+host-suffix, nypost.com, PROXY
+host-suffix, npr.org, PROXY
+host-suffix, pbs.org, PROXY
+host-suffix, politico.com, PROXY
+host-suffix, axios.com, PROXY
+host-suffix, cnbc.com, PROXY
+host-suffix, businessinsider.com, PROXY
+host-suffix, huffpost.com, PROXY
+host-suffix, vox.com, PROXY
+host-suffix, buzzfeed.com, PROXY
+host-suffix, vice.com, PROXY
+host-suffix, newsweek.com, PROXY
+host-suffix, apnews.com, PROXY
+host-suffix, ap.org, PROXY
+host-suffix, thehill.com, PROXY
+host-suffix, slate.com, PROXY
+host-suffix, theintercept.com, PROXY
+host-suffix, propublica.org, PROXY
+host-suffix, foreignpolicy.com, PROXY
+host-suffix, foreignaffairs.com, PROXY
+host-suffix, nationalgeographic.com, PROXY
+host-suffix, scientificamerican.com, PROXY
+host-suffix, mashable.com, PROXY
+host-suffix, gizmodo.com, PROXY
+host-suffix, lifehacker.com, PROXY
+host-suffix, cbc.ca, PROXY
+host-suffix, theglobeandmail.com, PROXY
+
+# ===== 媒体: 英国 / 欧洲 =====
+host-suffix, dailymail.co.uk, PROXY
+host-suffix, independent.co.uk, PROXY
+host-suffix, telegraph.co.uk, PROXY
+host-suffix, thetimes.co.uk, PROXY
+host-suffix, sky.com, PROXY
+host-suffix, euronews.com, PROXY
+host-suffix, spiegel.de, PROXY
+host-suffix, lemonde.fr, PROXY
+host-suffix, lefigaro.fr, PROXY
+host-suffix, elpais.com, PROXY
+host-suffix, corriere.it, PROXY
+host-suffix, swissinfo.ch, PROXY
+host-suffix, meduza.io, PROXY
+
+# ===== 媒体: 日本 / 韩国 =====
+host-suffix, yomiuri.co.jp, PROXY
+host-suffix, asahi.com, PROXY
+host-suffix, mainichi.jp, PROXY
+host-suffix, nikkei.com, PROXY
+host-suffix, sankei.com, PROXY
+host-suffix, japantimes.co.jp, PROXY
+host-suffix, kyodonews.net, PROXY
+host-suffix, nhk.or.jp, PROXY
+host-suffix, nhk.jp, PROXY
+host-suffix, chosun.com, PROXY
+host-suffix, joongang.co.kr, PROXY
+host-suffix, koreaherald.com, PROXY
+host-suffix, koreatimes.co.kr, PROXY
+host-suffix, hani.co.kr, PROXY
+host-suffix, yna.co.kr, PROXY
+
+# ===== 媒体: 港台 / 东南亚 / 华文 =====
+host-suffix, scmp.com, PROXY
+host-suffix, hk01.com, PROXY
+host-suffix, mingpao.com, PROXY
+host-suffix, udn.com, PROXY
+host-suffix, ltn.com.tw, PROXY
+host-suffix, chinatimes.com, PROXY
+host-suffix, setn.com, PROXY
+host-suffix, ettoday.net, PROXY
+host-suffix, cna.com.tw, PROXY
+host-suffix, storm.mg, PROXY
+host-suffix, thenewslens.com, PROXY
+host-suffix, cw.com.tw, PROXY
+host-suffix, zaobao.com.sg, PROXY
+host-suffix, straitstimes.com, PROXY
+host-suffix, channelnewsasia.com, PROXY
+host-suffix, voachinese.com, PROXY
+
+# ===== 媒体: 澳洲 / 印度 / 中东 =====
+host-suffix, abc.net.au, PROXY
+host-suffix, smh.com.au, PROXY
+host-suffix, theage.com.au, PROXY
+host-suffix, news.com.au, PROXY
+host-suffix, indiatimes.com, PROXY
+host-suffix, ndtv.com, PROXY
+host-suffix, hindustantimes.com, PROXY
+host-suffix, thehindu.com, PROXY
+host-suffix, haaretz.com, PROXY
+host-suffix, timesofisrael.com, PROXY
+
+# ===== 大学 (按教育域名后缀整体覆盖，国内 edu.cn 不受影响) =====
+host-suffix, edu, PROXY
+host-suffix, ac.uk, PROXY
+host-suffix, edu.au, PROXY
+host-suffix, ac.jp, PROXY
+host-suffix, ac.kr, PROXY
+host-suffix, edu.sg, PROXY
+host-suffix, edu.hk, PROXY
+host-suffix, edu.tw, PROXY
+# 不在上述后缀内的名校
+host-suffix, hku.hk, PROXY
+host-suffix, utoronto.ca, PROXY
+host-suffix, ubc.ca, PROXY
+host-suffix, mcgill.ca, PROXY
+host-suffix, uwaterloo.ca, PROXY
+host-suffix, ethz.ch, PROXY
+host-suffix, epfl.ch, PROXY
+host-suffix, tum.de, PROXY
+host-suffix, lmu.de, PROXY
+host-suffix, tudelft.nl, PROXY
+host-suffix, kuleuven.be, PROXY
+
+# ===== 学术 / 公开课 =====
+host-suffix, arxiv.org, PROXY
+host-suffix, jstor.org, PROXY
+host-suffix, nature.com, PROXY
+host-suffix, science.org, PROXY
+host-suffix, springer.com, PROXY
+host-suffix, wiley.com, PROXY
+host-suffix, ieee.org, PROXY
+host-suffix, acm.org, PROXY
+host-suffix, researchgate.net, PROXY
+host-suffix, academia.edu, PROXY
+host-suffix, coursera.org, PROXY
+host-suffix, edx.org, PROXY
+host-suffix, khanacademy.org, PROXY
+host-suffix, udemy.com, PROXY
+
+# ===== 搜索 / 图库 / 工具 =====
+host-suffix, duckduckgo.com, PROXY
+host-suffix, brave.com, PROXY
+host-suffix, startpage.com, PROXY
+host-suffix, yahoo.com, PROXY
+host-suffix, yimg.com, PROXY
+host-suffix, wolframalpha.com, PROXY
+host-suffix, unsplash.com, PROXY
+host-suffix, pexels.com, PROXY
+host-suffix, pixabay.com, PROXY
+host-suffix, shutterstock.com, PROXY
+host-suffix, gettyimages.com, PROXY
+host-suffix, speedtest.net, PROXY
+host-suffix, ookla.com, PROXY
+
+# ===== 购物 / 出行 / 支付 =====
+host-suffix, amazon.com, PROXY
+host-suffix, amazon.co.jp, PROXY
+host-suffix, amazon.co.uk, PROXY
+host-suffix, amazon.de, PROXY
+host-suffix, media-amazon.com, PROXY
+host-suffix, ssl-images-amazon.com, PROXY
+host-suffix, ebay.com, PROXY
+host-suffix, ebayimg.com, PROXY
+host-suffix, etsy.com, PROXY
+host-suffix, walmart.com, PROXY
+host-suffix, target.com, PROXY
+host-suffix, bestbuy.com, PROXY
+host-suffix, booking.com, PROXY
+host-suffix, airbnb.com, PROXY
+host-suffix, tripadvisor.com, PROXY
+host-suffix, expedia.com, PROXY
+host-suffix, uber.com, PROXY
+host-suffix, lyft.com, PROXY
+host-suffix, grab.com, PROXY
+host-suffix, doordash.com, PROXY
+host-suffix, paypal.com, PROXY
+host-suffix, paypalobjects.com, PROXY
+host-suffix, stripe.com, PROXY
+host-suffix, wise.com, PROXY
+
+# ===== 加密货币 / 金融 =====
+host-suffix, coinbase.com, PROXY
+host-suffix, binance.com, PROXY
+host-suffix, kraken.com, PROXY
+host-suffix, tradingview.com, PROXY
+host-suffix, coingecko.com, PROXY
+host-suffix, coinmarketcap.com, PROXY
+host-suffix, etherscan.io, PROXY
+
+# ===== 游戏 =====
+host-suffix, epicgames.com, PROXY
+host-suffix, unrealengine.com, PROXY
+host-suffix, ea.com, PROXY
+host-suffix, ubisoft.com, PROXY
+host-suffix, ubi.com, PROXY
+host-suffix, playstation.com, PROXY
+host-suffix, playstation.net, PROXY
+host-suffix, sonyentertainmentnetwork.com, PROXY
+host-suffix, nintendo.com, PROXY
+host-suffix, nintendo.net, PROXY
+host-suffix, roblox.com, PROXY
+host-suffix, rbxcdn.com, PROXY
+host-suffix, minecraft.net, PROXY
+host-suffix, mojang.com, PROXY
+host-suffix, gog.com, PROXY
+host-suffix, itch.io, PROXY
+host-suffix, fandom.com, PROXY
+host-suffix, wikia.com, PROXY
+
+# ===== Telegram IP 段 (Telegram 常直连 IP，需要单独规则) =====
+# 官方最新列表: https://core.telegram.org/resources/cidr.txt
+ip-cidr, 91.105.192.0/23, PROXY, no-resolve
+ip-cidr, 91.108.4.0/22, PROXY, no-resolve
+ip-cidr, 91.108.8.0/22, PROXY, no-resolve
+ip-cidr, 91.108.12.0/22, PROXY, no-resolve
+ip-cidr, 91.108.16.0/22, PROXY, no-resolve
+ip-cidr, 91.108.56.0/22, PROXY, no-resolve
+ip-cidr, 109.239.140.0/24, PROXY, no-resolve
+ip-cidr, 149.154.160.0/20, PROXY, no-resolve
+ip-cidr, 185.76.151.0/24, PROXY, no-resolve
+
+# ===== LINE IP 段 (LINE 部分流量直连 IP) =====
+ip-cidr, 103.2.28.0/22, PROXY, no-resolve
+ip-cidr, 103.2.30.0/23, PROXY, no-resolve
+ip-cidr, 119.235.224.0/24, PROXY, no-resolve
+ip-cidr, 119.235.232.0/24, PROXY, no-resolve
+ip-cidr, 119.235.235.0/24, PROXY, no-resolve
+ip-cidr, 119.235.236.0/23, PROXY, no-resolve
+ip-cidr, 147.92.128.0/17, PROXY, no-resolve
+ip-cidr, 203.104.128.0/19, PROXY, no-resolve
