@@ -3,6 +3,7 @@
 # 不含: YouTube / TikTok / Apple / Microsoft / 字节系 (已有单独规则)
 
 # ===== Meta =====
+host-suffix, v2ex.com, PROXY
 host-suffix, facebook.com, PROXY
 host-suffix, facebook.net, PROXY
 host-suffix, fb.com, PROXY
