@@ -2,33 +2,6 @@
 # 用法: 在 [filter_remote] 中直接引用本文件，策略已写为 PROXY (如再加 force-policy 会覆盖它)
 # 不含: YouTube / TikTok / Apple / Microsoft / 字节系 (已有单独规则)
 
-# ===== Google =====
-host-suffix, google.com, PROXY
-host-suffix, google, PROXY
-host-suffix, googleapis.com, PROXY
-host-suffix, gstatic.com, PROXY
-host-suffix, googleusercontent.com, PROXY
-host-suffix, ggpht.com, PROXY
-host-suffix, gvt1.com, PROXY
-host-suffix, gvt2.com, PROXY
-host-suffix, goo.gl, PROXY
-host-suffix, g.co, PROXY
-host-suffix, withgoogle.com, PROXY
-host-suffix, blogspot.com, PROXY
-host-suffix, blogger.com, PROXY
-host-suffix, appspot.com, PROXY
-host-suffix, googlesource.com, PROXY
-host-suffix, android.com, PROXY
-host-suffix, chromium.org, PROXY
-host-suffix, golang.org, PROXY
-host-suffix, go.dev, PROXY
-host-suffix, web.dev, PROXY
-host-suffix, tensorflow.org, PROXY
-host-suffix, flutter.dev, PROXY
-host-suffix, dart.dev, PROXY
-host-suffix, firebaseio.com, PROXY
-host-suffix, firebaseapp.com, PROXY
-
 # ===== Meta =====
 host-suffix, facebook.com, PROXY
 host-suffix, facebook.net, PROXY
