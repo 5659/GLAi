@@ -383,9 +383,11 @@ host-suffix, hani.co.kr, PROXY
 host-suffix, yna.co.kr, PROXY
 
 # ===== 媒体: 港台 / 东南亚 / 华文 =====
+# 香港
 host-suffix, scmp.com, PROXY
 host-suffix, hk01.com, PROXY
 host-suffix, mingpao.com, PROXY
+# 台湾: 综合报刊与网站
 host-suffix, udn.com, PROXY
 host-suffix, ltn.com.tw, PROXY
 host-suffix, chinatimes.com, PROXY
@@ -395,6 +397,35 @@ host-suffix, cna.com.tw, PROXY
 host-suffix, storm.mg, PROXY
 host-suffix, thenewslens.com, PROXY
 host-suffix, cw.com.tw, PROXY
+host-suffix, newtalk.tw, PROXY
+host-suffix, upmedia.mg, PROXY
+host-suffix, peoplenews.tw, PROXY
+host-suffix, taisounds.com, PROXY
+host-suffix, mirrormedia.mg, PROXY
+host-suffix, twreporter.org, PROXY
+host-suffix, theinitium.com, PROXY
+host-suffix, ctee.com.tw, PROXY
+host-suffix, businessweekly.com.tw, PROXY
+host-suffix, gvm.com.tw, PROXY
+host-suffix, businesstoday.com.tw, PROXY
+# 台湾: 电视台与广播
+host-suffix, globalnewstv.com.tw, PROXY
+host-suffix, tvbs.com.tw, PROXY
+host-suffix, ebc.net.tw, PROXY
+host-suffix, ftvnews.com.tw, PROXY
+host-suffix, ftv.com.tw, PROXY
+host-suffix, pts.org.tw, PROXY
+host-suffix, cts.com.tw, PROXY
+host-suffix, ttv.com.tw, PROXY
+host-suffix, ctv.com.tw, PROXY
+host-suffix, ustv.com.tw, PROXY
+host-suffix, mnews.tw, PROXY
+host-suffix, rti.org.tw, PROXY
+# 台湾: 英文
+host-suffix, focustaiwan.tw, PROXY
+host-suffix, taiwannews.com.tw, PROXY
+host-suffix, taipeitimes.com, PROXY
+# 新加坡与华文
 host-suffix, zaobao.com.sg, PROXY
 host-suffix, straitstimes.com, PROXY
 host-suffix, channelnewsasia.com, PROXY
