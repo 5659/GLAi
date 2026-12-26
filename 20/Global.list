@@ -388,6 +388,8 @@ host-suffix, scmp.com, PROXY
 host-suffix, hk01.com, PROXY
 host-suffix, mingpao.com, PROXY
 # 台湾: 综合报刊与网站
+
+host-suffix,asiadigital.com.tw, PROXY
 host-suffix, udn.com, PROXY
 host-suffix, ltn.com.tw, PROXY
 host-suffix, chinatimes.com, PROXY
