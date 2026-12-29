@@ -2,7 +2,7 @@
 脚本功能：V2EX 每日签到
 Version  : v1.2.1
 更新时间：2026-12-29
-作者：Curtinp118
+作者：Curtinp118（有变动）
 Platform : Quantumult X / Loon / Surge
 
 使用说明：
