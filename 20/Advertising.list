@@ -1,6 +1,8 @@
 # Advertising
 # > General
-DOMAIN-KEYWORD,adservice,REJECT
+DOMAIN-KEYWORD,adservice,
+REJECTDOMAIN-KEYWORD,alook,REJECT
+
 DOMAIN-SUFFIX, app-analytics-services.com, REJECT
 DOMAIN-SUFFIX, app-analytics-services-att.com, REJECT
 
