@@ -555,6 +555,9 @@ host-suffix, itch.io, PROXY
 host-suffix, fandom.com, PROXY
 host-suffix, wikia.com, PROXY
 host-suffix, revma.com, PROXY
+host-suffix, chinadigitaltimes.net, PROXY
+host-suffix, b-cdn.net, PROXY
+
 
 # ===== Telegram IP 段 (Telegram 常直连 IP，需要单独规则) =====
 # 官方最新列表: https://core.telegram.org/resources/cidr.txt
