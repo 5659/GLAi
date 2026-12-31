@@ -767,51 +767,53 @@ DOMAIN,mqtt.zhihu.com,REJECT
 DOMAIN,sugar.zhihu.com,REJECT
 IP-CIDR,118.89.204.198/32,REJECT
 
+
 # 阿里统计 / 追踪
-host, acs4baichuan.m.taobao.com, reject
-host, adash.m.taobao.com, reject
-host, adashbc.m.taobao.com, reject
-host, adashbc.ut.taobao.com, reject
-host, adashx.m.taobao.com, reject
-host, adashxgc.ut.taobao.com, reject
-host, c-adash.m.taobao.com, reject
-host, h-adashx.ut.taobao.com, reject
-host, m-adash.m.taobao.com, reject
+HOST, acs4baichuan.m.taobao.com, REJECT
+HOST, adash.m.taobao.com, REJECT
+HOST, adashbc.m.taobao.com, REJECT
+HOST, adashbc.ut.taobao.com, REJECT
+HOST, adashx.m.taobao.com, REJECT
+HOST, adashxgc.ut.taobao.com, REJECT
+HOST, c-adash.m.taobao.com, REJECT
+HOST, h-adashx.ut.taobao.com, REJECT
+HOST, m-adash.m.taobao.com, REJECT
 
 # 淘宝广告 / 导购
-host, ai.taobao.com, reject
-host, re.m.taobao.com, reject
-host, re.taobao.com, reject
-host, show.re.taobao.com, reject
-host, simaba.taobao.com, reject
-host, tunion-api.m.taobao.com, reject
+HOST, ai.taobao.com, REJECT
+HOST, re.m.taobao.com, REJECT
+HOST, re.taobao.com, REJECT
+HOST, show.re.taobao.com, REJECT
+HOST, simaba.taobao.com, REJECT
+HOST, tunion-api.m.taobao.com, REJECT
 
 # 阿里其他（用途未逐一核实）
-host, agoodm.m.taobao.com, reject
-host, ai.m.taobao.com, reject
-host, api.waptest.taobao.com, reject
-host, apoll.m.taobao.com, reject
-host, nbsdk-baichuan.taobao.com, reject
-host, rj.m.taobao.com, reject
-host, sdkinit.taobao.com, reject
-host, unitacs.m.taobao.com, reject
-host, w.m.taobao.com, reject
+HOST, agoodm.m.taobao.com, REJECT
+HOST, ai.m.taobao.com, REJECT
+HOST, api.waptest.taobao.com, REJECT
+HOST, apoll.m.taobao.com, REJECT
+HOST, nbsdk-baichuan.taobao.com, REJECT
+HOST, rj.m.taobao.com, REJECT
+HOST, sdkinit.taobao.com, REJECT
+HOST, unitacs.m.taobao.com, REJECT
+HOST, w.m.taobao.com, REJECT
 
 # 第三方统计 / 归因 / 崩溃上报
-host-suffix, umeng.com, reject
-host-suffix, umengcloud.com, reject
-host-suffix, umsns.com, reject
-host-suffix, appsflyer.com, reject
-host-suffix, flurry.com, reject
-host-suffix, crashlytics.com, reject
-host-suffix, mob.com, reject
-host, ios.bugly.qq.com, reject
-host, pingma.qq.com, reject
+HOST-SUFFIX, umeng.com, REJECT
+HOST-SUFFIX, umengcloud.com, REJECT
+HOST-SUFFIX, umsns.com, REJECT
+HOST-SUFFIX, appsflyer.com, REJECT
+HOST-SUFFIX, flurry.com, REJECT
+HOST-SUFFIX, crashlytics.com, REJECT
+HOST-SUFFIX, mob.com, REJECT
+HOST, ios.bugly.qq.com, REJECT
+HOST, pingma.qq.com, REJECT
 
 # 百度
-host-suffix, pos.baidu.com, reject
-host, hm.baidu.com, reject
-host, hpd.baidu.com, reject
+HOST-SUFFIX, pos.baidu.com, REJECT
+HOST, hm.baidu.com, REJECT
+HOST, hpd.baidu.com, REJECT
+
 
 
 
