@@ -1,5 +1,5 @@
-DOMAIN-SUFFIX,itunes.apple.com,REJECT
-DOMAIN-SUFFIX,apps.apple.com,REJECT
-DOMAIN-SUFFIX,mzstatic.com,REJECT
-DOMAIN-SUFFIX,iosapps.itunes.apple.com,REJECT
-DOMAIN-SUFFIX,download.itunes.apple.com,REJECT
+DOMAIN-SUFFIX,itunes.apple.com,APP
+DOMAIN-SUFFIX,apps.apple.com,APP
+DOMAIN-SUFFIX,mzstatic.com,APP
+DOMAIN-SUFFIX,iosapps.itunes.apple.com,APP
+DOMAIN-SUFFIX,download.itunes.apple.com,APP
