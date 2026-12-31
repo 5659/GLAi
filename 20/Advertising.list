@@ -814,6 +814,7 @@ HOST, pingma.qq.com, REJECT
 HOST-SUFFIX, pos.baidu.com, REJECT
 HOST, hm.baidu.com, REJECT
 HOST, hpd.baidu.com, REJECT
+HOST-SUFFIX, vpsdawanjia.com, REJECT
 
 
 
